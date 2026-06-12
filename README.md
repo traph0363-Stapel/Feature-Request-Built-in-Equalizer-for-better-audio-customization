@@ -1,0 +1,2 @@
+# Feature-Request-Built-in-Equalizer-for-better-audio-customization
+I have been a loyal SoundCloud user for many years and am impressed by the platform’s musical diversity. However tracks are often uploaded by artists in terrible quality. Iam convinced that a built in equalizer can significantly improve the listening experience in many cases, as it can be tailored to each individual’s personal taste. Add feature .
